@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="shared_posters" path="posters/" />
+    <files-path name="cached_photos" path="one_cache/" />
+    <files-path name="user_photos" path="user_photos/" />
+</paths>

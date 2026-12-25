@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimalist silky ribbon knot / untying loop motif -->
+    <path
+        android:strokeColor="#3A6358"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M30,68 C30,46 50,36 54,50 C58,64 78,54 78,36" />
+    <path
+        android:strokeColor="#6E8F82"
+        android:strokeWidth="3.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M34,42 C46,34 62,38 54,52 C46,66 64,74 76,64" />
+    <path
+        android:fillColor="#C67D63"
+        android:pathData="M54,48 A4,4 0 1,0 54,56 A4,4 0 1,0 54,48 Z" />
+</vector>
